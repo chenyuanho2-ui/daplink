@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/AWORK/04_Archives/SOFT/stm32/project/daplink/stm32H7daplink/daplink/build/Debug/cmake_install.cmake",
+		"D:/AWORK/04_Archives/SOFT/stm32/project/daplink/stm32H7daplink/daplink/build/Debug/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

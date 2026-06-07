@@ -1,0 +1,12 @@
+D:/AWORK/04_Archives/SOFT/stm32/project/daplink/stm32H7daplink/daplink/USB_DEVICE/App/usbd_winusb.c:275:16:USBD_WINUSB_Init	24	static
+D:/AWORK/04_Archives/SOFT/stm32/project/daplink/stm32H7daplink/daplink/USB_DEVICE/App/usbd_winusb.c:325:16:USBD_WINUSB_DeInit	16	static
+D:/AWORK/04_Archives/SOFT/stm32/project/daplink/stm32H7daplink/daplink/USB_DEVICE/App/usbd_winusb.c:359:16:USBD_WINUSB_Setup	32	static
+D:/AWORK/04_Archives/SOFT/stm32/project/daplink/stm32H7daplink/daplink/USB_DEVICE/App/usbd_winusb.c:495:9:USBD_WINUSB_SendReport	32	static
+D:/AWORK/04_Archives/SOFT/stm32/project/daplink/stm32H7daplink/daplink/USB_DEVICE/App/usbd_winusb.c:529:9:USBD_WINUSB_ReceiveReport	24	static
+D:/AWORK/04_Archives/SOFT/stm32/project/daplink/stm32H7daplink/daplink/USB_DEVICE/App/usbd_winusb.c:549:6:USBD_WINUSB_RegisterDataOutCallback	16	static
+D:/AWORK/04_Archives/SOFT/stm32/project/daplink/stm32H7daplink/daplink/USB_DEVICE/App/usbd_winusb.c:556:16:USBD_WINUSB_DataIn	16	static
+D:/AWORK/04_Archives/SOFT/stm32/project/daplink/stm32H7daplink/daplink/USB_DEVICE/App/usbd_winusb.c:570:16:USBD_WINUSB_DataOut	24	static
+D:/AWORK/04_Archives/SOFT/stm32/project/daplink/stm32H7daplink/daplink/USB_DEVICE/App/usbd_winusb.c:598:17:USBD_WINUSB_GetFSCfgDesc	16	static
+D:/AWORK/04_Archives/SOFT/stm32/project/daplink/stm32H7daplink/daplink/USB_DEVICE/App/usbd_winusb.c:604:17:USBD_WINUSB_GetHSCfgDesc	16	static
+D:/AWORK/04_Archives/SOFT/stm32/project/daplink/stm32H7daplink/daplink/USB_DEVICE/App/usbd_winusb.c:610:17:USBD_WINUSB_GetOtherSpeedCfgDesc	16	static
+D:/AWORK/04_Archives/SOFT/stm32/project/daplink/stm32H7daplink/daplink/USB_DEVICE/App/usbd_winusb.c:616:17:USBD_WINUSB_GetDeviceQualifierDesc	16	static
